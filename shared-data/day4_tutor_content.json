@@ -1,0 +1,32 @@
+[
+  {
+    "id": "variables",
+    "title": "Variables in Programming",
+    "summary": "Variables are containers that store data values in programming. Think of them as labeled boxes where you can put information and retrieve it later. For example, in Python, you might write 'age = 25' to store the number 25 in a variable called age. Variables make your code reusable and easier to understand because you can give meaningful names to values instead of using numbers or text directly everywhere.",
+    "sample_question": "What is a variable and why is it useful in programming? Can you give an example?"
+  },
+  {
+    "id": "loops",
+    "title": "Loops in Programming",
+    "summary": "Loops allow you to repeat a block of code multiple times without writing the same code over and over. There are two main types: for loops and while loops. A for loop repeats a specific number of times, like counting from 1 to 10. A while loop continues as long as a condition is true, like asking for user input until they type 'quit'. Loops are essential for tasks like processing lists of data or repeating actions.",
+    "sample_question": "Explain the difference between a for loop and a while loop. When would you use each one?"
+  },
+  {
+    "id": "functions",
+    "title": "Functions in Programming",
+    "summary": "Functions are reusable blocks of code that perform a specific task. You can think of them as mini-programs within your program. Functions take inputs called parameters, do something with them, and optionally return a result. For example, a function called calculate_area might take length and width as inputs and return the area. Functions help organize code, avoid repetition, and make programs easier to test and debug.",
+    "sample_question": "What is a function and how does it help organize your code? Give an example of when you'd use one."
+  },
+  {
+    "id": "conditionals",
+    "title": "Conditional Statements",
+    "summary": "Conditional statements let your program make decisions based on different conditions. The most common is the if-else statement. For example, if a user's age is over 18, show adult content, else show kid-friendly content. You can also chain multiple conditions using elif (else if). Conditionals are the foundation of program logic and allow your code to respond differently to different situations.",
+    "sample_question": "How do if-else statements work? Can you explain a real-world scenario where you'd use them?"
+  },
+  {
+    "id": "arrays",
+    "title": "Arrays and Lists",
+    "summary": "Arrays or lists are collections that store multiple values in a single variable. Instead of creating separate variables for each item, you can store them all in one list. For example, fruits = ['apple', 'banana', 'orange'] stores three fruits in one variable. You can access items by their position (index), add new items, remove items, and loop through all items. Lists are perfect for managing groups of related data.",
+    "sample_question": "What is an array or list? How is it different from a regular variable, and when would you use one?"
+  }
+]
